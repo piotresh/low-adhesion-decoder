@@ -1,0 +1,9 @@
+chmod +x /opt/low_adhesion_decoder/run_decoder.sh
+
+sudo systemctl daemon-reexec
+sudo systemctl daemon-reload
+sudo systemctl enable decoder.service
+sudo systemctl start decoder.service
+
+systemctl status decoder.service
+tail -f /var/log/decoder.log

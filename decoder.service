@@ -1,0 +1,16 @@
+[Unit]
+Description=Snowflake Decoder Pipeline
+After=network.target
+
+[Service]
+User=REDACTED
+WorkingDirectory=/opt/low_adhesion_decoder
+ExecStart=/opt/low_adhesion_decoder/run_decoder.sh
+Restart=always
+RestartSec=10
+Environment=PATH=/opt/low_adhesion_decoder/.venv/bin:/usr/bin:/bin
+StandardOutput=append:/var/log/decoder.log
+StandardError=append:/var/log/decoder_error.log
+
+[Install]
+WantedBy=multi-user.target

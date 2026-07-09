@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Local secrets and credentials
+*.pem
+*.key
+.env
+.env.*
+
+# Runtime outputs
+*.log
+progress_*.txt
+processed_file_hashes.json
+data_to_snwflk.log
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
